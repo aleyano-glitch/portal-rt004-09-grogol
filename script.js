@@ -135,7 +135,7 @@ function renderKonten() {
         wadahMisi.innerHTML += `<li>${misi}</li>`;
     });
 
-            // 5. Render Struktur Pengurus
+              // 5. Render Struktur Pengurus
     const wadahPengurus = document.getElementById('daftar-pengurus');
     dataPengurus.forEach(p => {
         const urlWA = new URL("https://whatsapp.com");
@@ -153,8 +153,6 @@ function renderKonten() {
             </div>
         `;
     });
-
-
 }
 
 renderKonten();
