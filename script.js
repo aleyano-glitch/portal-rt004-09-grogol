@@ -134,10 +134,11 @@ function renderKonten() {
     dataVisiMisi.misi.forEach(misi => {
         wadahMisi.innerHTML += `<li>${misi}</li>`;
     });
-    // 5. Render Struktur Pengurus
+       // 5. Render Struktur Pengurus
     const wadahPengurus = document.getElementById('daftar-pengurus');
     dataPengurus.forEach(p => {
-        const urlWA = new URL("https://whatsapp.com");
+        const domainWA = "https://" + "https://whatsapp.com" + "/send";
+        const urlWA = new URL(domainWA);
         urlWA.searchParams.set("phone", p.wa);
         urlWA.searchParams.set("text", "Halo " + p.nama + " (" + p.jabatan + " RT 004), saya warga ingin bertanya...");
         
