@@ -137,17 +137,15 @@ function renderKonten() {
        // 5. Render Struktur Pengurus
     const wadahPengurus = document.getElementById('daftar-pengurus');
     dataPengurus.forEach(p => {
-        const domainWA = "https://" + "https://whatsapp.com" + "/send";
-        const urlWA = new URL(domainWA);
-        urlWA.searchParams.set("phone", p.wa);
-        urlWA.searchParams.set("text", "Halo " + p.nama + " (" + p.jabatan + " RT 004), saya warga ingin bertanya...");
+        const pesan = encodeURIComponent("Halo " + p.nama + " (" + p.jabatan + " RT 004), saya warga ingin bertanya...");
+        const linkLangsung = "whatsapp://send?phone=" + p.wa + "&text=" + pesan;
         
         wadahPengurus.innerHTML += `
             <div class="card">
                 <span class="jabatan">${p.jabatan}</span>
                 <h3 style="margin: 0.3rem 0;">${p.nama}</h3>
                 <p style="color: #64748b; font-size: 0.9rem;">Alamat: ${p.blok}</p>
-                <a href="${urlWA.href}" target="_blank" class="btn-wa">
+                <a href="${linkLangsung}" class="btn-wa">
                     💬 Hubungi via WhatsApp
                 </a>
             </div>
