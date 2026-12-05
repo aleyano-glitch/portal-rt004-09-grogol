@@ -1,0 +1,57 @@
+:root {
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --bg: #f8fafc;
+    --text: #1e293b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; line-height: 1.6; }
+
+/* Header & Navigasi */
+header { background: var(--primary); color: white; text-align: center; padding-top: 2rem; }
+.header-content h1 { font-size: 1.8rem; letter-spacing: 0.5px; }
+.header-content p { opacity: 0.9; font-size: 0.95rem; margin-top: 0.25rem; padding: 0 1rem; }
+
+nav { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.5rem; background: var(--primary-dark); padding: 0.6rem; flex-wrap: wrap; }
+.nav-btn { background: transparent; border: none; color: #cbd5e1; padding: 0.6rem 1.1rem; cursor: pointer; font-weight: 600; border-radius: 6px; transition: 0.2s; font-size: 0.95rem; }
+.nav-btn:hover, .nav-btn.active { background: white; color: var(--primary-dark); }
+
+/* Layout Utama */
+.container { max-width: 960px; width: 100%; margin: 2rem auto; padding: 0 1rem; flex: 1; }
+.section-title { margin-bottom: 1.2rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+.subtitle { color: #64748b; margin-top: -0.8rem; margin-bottom: 1.5rem; font-size: 0.95rem; }
+
+.tab-content { display: none; animation: fadeIn 0.25s ease-in; }
+.tab-content.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Kartu & Daftar */
+.list-stack { display: flex; flex-direction: column; gap: 1rem; }
+.grid-card { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+.card { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; }
+
+/* Pengumuman */
+.pengumuman-card { border-left: 5px solid var(--primary); }
+.pengumuman-card.penting { border-left-color: #d97706; background: #fffbeb; }
+.badge-tgl { font-size: 0.8rem; color: #64748b; font-weight: 600; display: block; margin-bottom: 0.3rem; }
+
+/* Kegiatan */
+.kegiatan-tag { display: inline-block; background: #ccfbf1; color: var(--primary-dark); font-size: 0.8rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 4px; margin-bottom: 0.6rem; }
+
+/* Visi Misi */
+.misi-list { padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; }
+
+/* Pengurus & Tombol WA */
+.jabatan { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--primary); font-weight: 700; }
+.btn-wa { display: inline-block; margin-top: 1rem; background: #25d366; color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.9rem; font-weight: 600; transition: 0.2s; }
+.btn-wa:hover { background: #1ebe5d; }
+
+footer { text-align: center; padding: 1.5rem; color: #64748b; font-size: 0.85rem; border-top: 1px solid #e2e8f0; margin-top: 3rem; }
+
+/* Galeri Foto */
+.galeri-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.galeri-card img { width: 100%; height: 200px; object-fit: cover; display: block; border-bottom: 1px solid #e2e8f0; }
+.galeri-caption { padding: 1.2rem; }
+.galeri-caption h3 { font-size: 1.05rem; margin-bottom: 0.3rem; color: #0f172a; }
+.galeri-caption span { font-size: 0.8rem; color: #64748b; display: block; margin-bottom: 0.5rem; }
