@@ -58,7 +58,7 @@ const dataGaleri = [
 
 // 4. DATA VISI & MISI
 const dataVisiMisi = {
-    visi: "Mewujudkan lingkungan RT 004 / RW 09 yang aman, bersih, rukun, transparan, dan saling peduli antarwarga.",
+    visi: "Mewujudkan lingkungan RT 004 / RW 09 yang aman, bersih, rukun, transparan, dan saling peduli antar warga.",
     misi: [
         "Meningkatkan keamanan dan ketertiban lingkungan melalui sistem ronda aktif dan pemasangan CCTV wilayah.",
         "Menjaga kebersihan serta kelestarian lingkungan melalui kerja bakti rutin dan pengelolaan sampah terpadu.",
