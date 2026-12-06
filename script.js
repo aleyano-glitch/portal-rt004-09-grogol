@@ -71,7 +71,8 @@ const dataVisiMisi = {
 const dataPengurus = [
     { jabatan: "Ketua RT", nama: "Bpk. M. Ali Wahyudin", blok: "RT 004/09 Grogol", wa: "6287786604772" },
     { jabatan: "Sekretaris", nama: "Bpk. Agus Kurniawan", blok: "RT 004/09 Grogol", wa: "6283891942004" },
-    { jabatan: "Bendahara", nama: "Ibu. Radita Millati", blok: "RT 004/09 Grogol", wa: "6285771239057" }
+    { jabatan: "Bendahara", nama: "Ibu. Radita Millati", blok: "RT 004/09 Grogol", wa: "6285771239057" },
+     { jabatan: "Dasawisma", nama: "Ibu. Yuyun Kurnia", blok: "RT 004/09 Grogol", wa: "6288294455671" }
 ];
 
 // =========================================================================
