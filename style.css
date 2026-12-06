@@ -18,6 +18,7 @@
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; 
 }
 
+
 body { 
     background: var(--bg); 
     color: var(--text); 
@@ -297,4 +298,25 @@ footer {
     .header-content h1 { font-size: 1.5rem; }
     .nav-btn { padding: 0.45rem 0.9rem; font-size: 0.85rem; }
     .card { padding: 1.25rem; }
+}
+/* Layanan Surat */
+.surat-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.syarat-list {
+    padding-left: 1.2rem;
+    font-size: 0.88rem;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.syarat-list li::marker {
+    color: var(--primary);
 }
