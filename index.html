@@ -20,6 +20,7 @@
             <p>Kelurahan Grogol, Kecamatan Grogol Petamburan, Jakarta Barat</p>
         </div>
         <nav>
+            <button class="nav-btn" onclick="openTab('surat', this)">Layanan Surat</button>
             <button class="nav-btn active" onclick="bukaTab('beranda', this)">Pengumuman</button>
             <button class="nav-btn" onclick="bukaTab('kegiatan', this)">Kegiatan Warga</button>
             <button class="nav-btn" onclick="bukaTab('galeri', this)">Galeri Foto</button>
@@ -29,6 +30,57 @@
     </header>
 
     <main class="container">
+        <!-- TAB LAYANAN SURAT -->
+<div id="surat" class="tab-content">
+  <h2 class="section-title">Layanan Surat Pengantar RT</h2>
+  <p class="subtitle">Siapkan persyaratan di bawah ini sebelum menghubungi pengurus melalui WhatsApp agar proses lebih cepat.</p>
+
+  <div class="grid-card">
+    <!-- Kartu 1: KTP / KK -->
+    <div class="card">
+      <span class="kegiatan-tag">Kependudukan</span>
+      <h3>Pengantar KTP & Kartu Keluarga</h3>
+      <p class="surat-desc">Untuk pembuatan KTP baru, perpanjangan, perubahan data KK, atau pindah datang/keluar.</p>
+      <ul class="syarat-list">
+        <li>Fotokopi KTP & KK lama (jika ada)</li>
+        <li>Surat Nikah / Akta Lahir (untuk tambah anggota KK)</li>
+      </ul>
+      <a href="https://wa.me" target="_blank" class="btn-wa">
+        Ajukan via WhatsApp
+      </a>
+    </div>
+
+    <!-- Kartu 2: Domisili -->
+    <div class="card">
+      <span class="kegiatan-tag">Keterangan Tinggal</span>
+      <h3>Surat Keterangan Domisili</h3>
+      <p class="surat-desc">Untuk warga kontrak/kos atau keperluan administrasi sekolah, bank, dan pekerjaan.</p>
+      <ul class="syarat-list">
+        <li>Fotokopi KTP asli daerah asal</li>
+        <li>Fotokopi Kartu Keluarga (KK)</li>
+      </ul>
+      <a href="https://wa.me" target="_blank" class="btn-wa">
+        Ajukan via WhatsApp
+      </a>
+    </div>
+
+    <!-- Kartu 3: SKCK / Umum -->
+    <div class="card">
+      <span class="kegiatan-tag">Kepolisian & Umum</span>
+      <h3>Pengantar SKCK & Nikah</h3>
+      <p class="surat-desc">Untuk pengurusan SKCK di Polsek Grogol Petamburan, surat nikah (N1-N4), atau surat kematian.</p>
+      <ul class="syarat-list">
+        <li>Fotokopi KTP & KK pemohon</li>
+        <li>Pas foto 4x6 (2 lembar, khusus SKCK/Nikah)</li>
+        <li>Surat keterangan RS (khusus surat kematian)</li>
+      </ul>
+      <a href="https://wa.me" target="_blank" class="btn-wa">
+        Ajukan via WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
         <!-- TAB 1: PENGUMUMAN -->
         <section id="beranda" class="tab-content active">
             <h2 class="section-title">Papan Pengumuman Warga</h2>
