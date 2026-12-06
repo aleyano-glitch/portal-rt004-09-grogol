@@ -6,7 +6,7 @@ const nomorPengurus = "6287786604772";
 
 document.querySelectorAll('.btn-wa[data-surat]').forEach(tombol => {
   const jenisSurat = tombol.getAttribute('data-surat');
-  const pesan = "Halo Pengurus RT 004, saya ingin mengajukan " + jenisSurat + ".\n\nNama: \n\NIK KTP/KK: \nAlamat/Blok: \nKeperluan: ";
+  const pesan = "Halo Pengurus RT 004, saya ingin mengajukan " + jenisSurat + ".\n\nNama: \n\NIK KTP: \n\NIK KK: \nAlamat: \nKeperluan: ";
   
   tombol.href = "https://" + "wa.me/" + nomorPengurus + "?text=" + encodeURIComponent(pesan);
   tombol.target = "_blank";
