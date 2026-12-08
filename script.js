@@ -69,7 +69,7 @@ const dataGaleri = [
    const dataPenghargaan = [
     {   
         file: "img/juara-dua-carnaval-2026.jpg",
-        judul: "Peringatan HUT RI ke-81",
+        judul: "Juara 2 Karnaval HUT RI ke-81",
         tanggal: "Agustus 2026",
         keterangan: "Prestasi dan kekompakan warga RT 004/09 Grogol sehingga meraih juara 2 dan juara tervaforite"
     },
