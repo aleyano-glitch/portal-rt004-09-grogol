@@ -73,6 +73,12 @@ const dataGaleri = [
         tanggal: "Agustus 2026",
         keterangan: "Prestasi dan kekompakan warga RT 004/09 Grogol sehingga meraih juara 2 dan juara tervaforite"
     },
+     {   
+        file: "img/juara-favorite-carnaval-2026.jpg",
+        judul: "Juara terfavorite Karnaval HUT RI ke-81",
+        tanggal: "Agustus 2026",
+        keterangan: "Prestasi dan kekompakan warga RT 004/09 Grogol sehingga meraih juara 2 dan juara tervaforite"
+    },
      {
         file: "img/juara-dua-kebersihan-2026.jpg",
         judul: "Apresiasi Lingkungan Bersih K3",
@@ -90,6 +96,12 @@ const dataGaleri = [
         judul: "Apresiasi Lingkungan Bersih K3",
         tanggal: "Agustus 2025",
         keterangan: "Penghargaan atas sinergi warga RT 004/09 dalam menghias lingkungan dan menjaga kebersihan."
+    },
+      {
+        file: "img/juara-tiga-catur-2025.jpg",
+        judul: "Juara 3 lomba catur HUT RI ke 80",
+        tanggal: "Agustus 2025",
+        keterangan: "Penghargaan atas turnament catur tingkat RW mewakili RT 004/09."
     }
 ];
 
