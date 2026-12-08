@@ -57,26 +57,31 @@ const dataGaleri = [
         judul: "Kegiatan Mediasi Pengurus RT/RW dengan pemilik rumah warga RT 004/09",
         tanggal: "April 2026",
         keterangan: "dilakukan beberapa kali mediasi terkait izin merenovasi rumah atau membangun pagar di sekeliling lingkugan RT 004/09."
+    },
+       file: "img/carnaval.jpeg",
+        judul: "Peringatan HUT RI ke-81",
+        tanggal: "Agustus 2026",
+        keterangan: "Suasana kemeriahan lomba anak-anak dan carnaval warga RT 004 dan merebut juara 2 ditambahkan Juara terfavorite karena terdapat kesalahan perhitungan dewan juri dalam menentukan juara 1."
     }
     ];
 
    const dataPenghargaan = [
     {   
-        file: "img/carnaval.jpeg",
+        file: "img/juara-dua-carnaval-2026.jpg",
         judul: "Peringatan HUT RI ke-81",
         tanggal: "Agustus 2026",
-        keterangan: "Suasana kemeriahan lomba anak-anak dan carnaval warga RT 004 dan merebut juara 2 ditambahkan Juara terfavorite karena terdapat kesalahan perhitungan dewan juri dalam menentukan juara 1."
+        keterangan: "Prestasi dan kekompakan warga RT 004/09 Grogol sehingga meraih juara 2 dan juara tervaforite"
     },
      {
-        file: "img/juara-satu-carnaval-2025.jpeg",
+        file: "img/juara-satu-carnaval-2025.jpg",
         judul: "Juara 1 Karnaval HUT RI ke-80",
         tanggal: "Agustus 2025",
         keterangan: "Prestasi warga RT 004/09 dalam memeriahkan perlombaan tingkat RW09."
     },
     {
-        file: "img/juara-dua-kebersihan-2025.jpeg",
+        file: "img/juara-dua-kebersihan-2025.jpg",
         judul: "Apresiasi Lingkungan Bersih K3",
-        tanggal: "2025",
+        tanggal: "Agustus 2025",
         keterangan: "Penghargaan atas sinergi warga RT 004/09 dalam menghias lingkungan dan menjaga kebersihan."
     }
 ];
