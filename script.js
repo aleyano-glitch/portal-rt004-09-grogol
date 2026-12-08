@@ -153,6 +153,22 @@ function renderKonten() {
             </div>
         `;
     });
+      // 3B. Render Pencapaian & Penghargaan
+    const wadahPenghargaan = document.getElementById('daftar-penghargaan');
+    if (wadahPenghargaan) {
+        dataPenghargaan.forEach(item => {
+            wadahPenghargaan.innerHTML += `
+                <div class="card galeri-card">
+                    <img src="${item.file}" alt="${item.judul}" loading="lazy">
+                    <div class="galeri-caption">
+                        <span>🏆 ${item.tanggal}</span>
+                        <h3>${item.judul}</h3>
+                        <p style="font-size: 0.9rem; color: #475569;">${item.keterangan}</p>
+                    </div>
+                </div>
+            `;
+        });
+    }
 
     // 4. Render Visi & Misi
     document.getElementById('teks-visi').innerText = `"${dataVisiMisi.visi}"`;
