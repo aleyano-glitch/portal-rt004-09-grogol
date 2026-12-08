@@ -58,12 +58,13 @@ const dataGaleri = [
         tanggal: "April 2026",
         keterangan: "dilakukan beberapa kali mediasi terkait izin merenovasi rumah atau membangun pagar di sekeliling lingkugan RT 004/09."
     },
-       file: "img/carnaval.jpeg",
+    {
+        file: "img/carnaval.jpeg",
         judul: "Peringatan HUT RI ke-81",
         tanggal: "Agustus 2026",
         keterangan: "Suasana kemeriahan lomba anak-anak dan carnaval warga RT 004 dan merebut juara 2 ditambahkan Juara terfavorite karena terdapat kesalahan perhitungan dewan juri dalam menentukan juara 1."
     }
-    ];
+];
 
    const dataPenghargaan = [
     {   
