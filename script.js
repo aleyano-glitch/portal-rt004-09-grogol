@@ -114,20 +114,20 @@ const dataPiagam = [
     {   
         file: "img/piagam-ketua-kpps-2024.jpg",
         judul: "PEMILU 2024",
-        tanggal: "April 2024",
-        keterangan: "Ketua RT terlibat akti dalam kegiatan sebagai Ketua KPPS"
+        tanggal: "Februari 2024",
+        keterangan: "Ketua RT terlibat aktif dalam kegiatan sebagai Ketua KPPS"
     },
      {   
-        file: "img/piagam-agus-kpps-2024.jpg",
+        file: "img/piagam-kpps-agus-2024.jpg",
         judul: "PEMILU 2024",
-        tanggal: "April 2024",
-        keterangan: "Sekretatis RT terlibat akti dalam kegiatan sebagai Anggota KPPS"
+        tanggal: "Februari 2024",
+        keterangan: "Sekretatis RT terlibat aktif dalam kegiatan sebagai Anggota KPPS"
     },
      {
         file: "img/piagam-kpps-2024.jpg",
         judul: "PEMILU 2024",
-        tanggal: "April 2024",
-        keterangan: "Bendahara RT terlibat akti dalam kegiatan sebagai Anggota KPPS"
+        tanggal: "Februari 2024",
+        keterangan: "Bendahara RT terlibat aktif dalam kegiatan sebagai Anggota KPPS"
     }
   ];
 
