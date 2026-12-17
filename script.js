@@ -203,7 +203,7 @@ function renderKonten() {
             </div>
         `;
     });
-      // 3B. Render Pencapaian & Penghargaan
+      // 3B. Render Pencapaian
     const wadahPenghargaan = document.getElementById('daftar-penghargaan');
     if (wadahPenghargaan) {
         dataPenghargaan.forEach(item => {
