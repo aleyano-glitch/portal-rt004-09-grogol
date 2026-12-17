@@ -110,6 +110,26 @@ const dataGaleri = [
         keterangan: "Penghargaan atas turnament catur tingkat RW mewakili RT 004/09."
     }
 ];
+const dataPiagam = [
+    {   
+        file: "img/piagam-ketua-kpps-2024.jpg",
+        judul: "PEMILU 2024",
+        tanggal: "April 2024",
+        keterangan: "Ketua RT terlibat akti dalam kegiatan sebagai Ketua KPPS"
+    },
+     {   
+        file: "img/piagam-agus-kpps-2024.jpg",
+        judul: "PEMILU 2024",
+        tanggal: "April 2024",
+        keterangan: "Sekretatis RT terlibat akti dalam kegiatan sebagai Anggota KPPS"
+    },
+     {
+        file: "img/piagam-kpps-2024.jpg",
+        judul: "PEMILU 2024",
+        tanggal: "April 2024",
+        keterangan: "Bendahara RT terlibat akti dalam kegiatan sebagai Anggota KPPS"
+    }
+  ];
 
 // 4. DATA VISI & MISI
 const dataVisiMisi = {
