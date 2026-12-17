@@ -138,7 +138,8 @@ const dataVisiMisi = {
         "Meningkatkan keamanan dan ketertiban lingkungan melalui sistem ronda aktif dan pemasangan CCTV wilayah.",
         "Menjaga kebersihan serta kelestarian lingkungan melalui kerja bakti rutin dan pengelolaan sampah terpadu.",
         "Menyelenggarakan administrasi dan pengelolaan keuangan kas RT yang jujur, terbuka, dan dapat diakses seluruh warga.",
-        "Mempererat kerukunan serta semangat gotong royong dalam kegiatan sosial maupun keagamaan."
+        "Mempererat kerukunan serta semangat gotong royong dalam kegiatan sosial maupun keagamaan.",
+        "Digitalilasi sistem administrasi baik pendataan warga maupun kas RT supaya bisa di akses secara realtime."
     ]
 };
 
