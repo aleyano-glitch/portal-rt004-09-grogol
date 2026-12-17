@@ -103,7 +103,7 @@ const dataGaleri = [
         judul: "Juara 1 lomba Kebersihan & Administrasi HUT RI ke 79",
         tanggal: "Agustus 2024",
         keterangan: "Penghargaan atas sinergi warga RT 004/09 dan dewan juri oleh Kelurahan Grogol."
-    }
+    },
       {
         file: "img/juara-tiga-catur-2025.jpg",
         judul: "Juara 3 lomba catur HUT RI ke 80",
