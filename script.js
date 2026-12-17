@@ -219,7 +219,22 @@ function renderKonten() {
             `;
         });
     }
-
+ // 6. Render Penghargaan
+    const wadahPiagam = document.getElementById('daftar-piagam');
+    if (wadahPiagam) {
+        dataPiagam.forEach(item => {
+            wadahPiagam.innerHTML += `
+                <div class="card galeri-card">
+                    <img src="${item.file}" alt="${item.judul}" loading="lazy">
+                    <div class="galeri-caption">
+                        <span>🏆 ${item.tanggal}</span>
+                        <h3>${item.judul}</h3>
+                        <p style="font-size: 0.9rem; color: #475569;">${item.keterangan}</p>
+                    </div>
+                </div>
+            `;
+        });
+    }
     // 4. Render Visi & Misi
     document.getElementById('teks-visi').innerText = `"${dataVisiMisi.visi}"`;
     const wadahMisi = document.getElementById('daftar-misi');
